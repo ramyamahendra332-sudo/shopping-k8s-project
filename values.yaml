@@ -1,0 +1,9 @@
+replicaCount: 2
+
+image:
+  repository: ramyar098/shopping-app
+  tag: v1
+
+service:
+  type: NodePort
+  port: 80
